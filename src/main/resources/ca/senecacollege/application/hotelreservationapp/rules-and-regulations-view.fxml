@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" prefHeight="700.0" prefWidth="800.0" spacing="20.0" style="-fx-background-color: #f4f4f4; -fx-border-radius: 10; -fx-background-radius: 10;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ca.senecacollege.application.hotelreservationapp.controller.RulesAndRegulationsController">
+    <padding>
+        <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+    </padding>
+    <children>
+        <Label text="Hotel Rules and Regulations" textFill="#333333">
+            <font>
+                <Font name="System Bold" size="36.0" />
+            </font>
+            <VBox.margin>
+                <Insets bottom="30.0" />
+            </VBox.margin>
+        </Label>
+        <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" style="-fx-background-color: transparent; -fx-border-color: #cccccc; -fx-border-radius: 5; -fx-background-radius: 5;">
+            <content>
+                <VBox alignment="TOP_LEFT" spacing="10.0" style="-fx-background-color: #ffffff; -fx-padding: 20;">
+                    <children>
+                        <Label text="1. Check-in/Check-out:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- Check-in time is 3:00 PM. Check-out time is 11:00 AM." textFill="#555555" wrapText="true" />
+                        <Label text="- Late check-out may incur additional charges." textFill="#555555" wrapText="true" />
+                        <Label text="2. Room Occupancy:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- Single rooms: Max 2 persons." textFill="#555555" wrapText="true" />
+                        <Label text="- Double rooms: Max 4 persons." textFill="#555555" wrapText="true" />
+                        <Label text="- Deluxe/Penthouse: Max 2 persons." textFill="#555555" wrapText="true" />
+                        <Label text="3. Pet Policy:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- Pets are not allowed on the premises." textFill="#555555" wrapText="true" />
+                        <Label text="4. Smoking Policy:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- Hotel ABC is a non-smoking facility. Smoking is strictly prohibited in all indoor areas." textFill="#555555" wrapText="true" />
+                        <Label text="- A cleaning fee will be charged for violations." textFill="#555555" wrapText="true" />
+                        <Label text="5. Damage to Property:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- Guests will be held responsible for any loss or damage to hotel property caused by themselves or their visitors." textFill="#555555" wrapText="true" />
+                        <Label text="6. Quiet Hours:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- Please observe quiet hours between 10:00 PM and 7:00 AM." textFill="#555555" wrapText="true" />
+                        <Label text="7. Valuables:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- The hotel is not responsible for any loss of personal valuables. Please use the in-room safe." textFill="#555555" wrapText="true" />
+                        <Label text="8. Emergency Procedures:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- In case of fire or other emergencies, please follow the instructions posted in your room and evacuate calmly." textFill="#555555" wrapText="true" />
+                        <Label text="9. Right to Refuse Service:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- The hotel reserves the right to refuse service to anyone and to remove any guest for inappropriate behavior." textFill="#555555" wrapText="true" />
+                        <Label text="10. Internet Usage:" textFill="#333333">
+                            <font>
+                                <Font name="System Bold" size="16.0" />
+                            </font>
+                        </Label>
+                        <Label text="- Free Wi-Fi is provided for guest use. Illegal activities or excessive bandwidth usage are prohibited." textFill="#555555" wrapText="true" />
+                    </children>
+                </VBox>
+            </content>
+        </ScrollPane>
+        <Button onAction="#handleBack" prefHeight="40.0" prefWidth="200.0" style="-fx-background-color: #333333; -fx-text-fill: white; -fx-font-weight: bold; -fx-border-radius: 8; -fx-background-radius: 8;" text="Back">
+            <font>
+                <Font size="16.0" />
+            </font>
+            <VBox.margin>
+                <Insets top="20.0" />
+            </VBox.margin>
+        </Button>
+    </children>
+</VBox>
